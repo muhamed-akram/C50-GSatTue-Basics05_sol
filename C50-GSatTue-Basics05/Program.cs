@@ -46,6 +46,11 @@ namespace C50_GSatTue_Basics05
                 Console.WriteLine(book.copiesInstock);//Q2 it compiles as internal accessable
                                                       //on the same project(assembly)
                 book.Genr = Genre.Science;//Q3
+               //Using the Genre enum above, print the underlying int value of 
+              //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            Console.WriteLine((int)Genre.NonFiction);//Q4
+            Console.WriteLine((int)Genre.Fiction);//Q4
+            Console.WriteLine((int)Genre.Science);//Q4
             }
         }
     }
