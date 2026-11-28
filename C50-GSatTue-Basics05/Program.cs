@@ -1,6 +1,8 @@
-﻿using System.ComponentModel;
+﻿using Microsoft.VisualBasic;
+using System.ComponentModel;
 using System.Drawing;
 using System.Reflection;
+using System.Threading.Channels;
 
 namespace C50_GSatTue_Basics05
 {
@@ -87,6 +89,15 @@ namespace C50_GSatTue_Basics05
             Genre g1;
             g1 = (Genre)Enum.Parse(typeof(Genre),genreText);
             Console.WriteLine(g1);
+            #endregion
+            #region Question 9
+            //Given string genreText = "Mystery"; (not a valid Genre value),
+            //use Enum.TryParse() to 
+            //attempt the conversion.Print "Unknown genre" if it fails.
+
+            string genreText2 = "mystrey";
+            Console.WriteLine( Enum.TryParse(genreText2, out Genre result) ? result : "Unknown");
+
             #endregion
 
 
