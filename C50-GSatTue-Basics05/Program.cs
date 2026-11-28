@@ -9,6 +9,12 @@
         public class Book
         {
             private string password = "secret";
+            #region Question 2
+            //Add an internal int copiesInStock = 5;
+            //field to Book. Print it from Main. Does it compile? 
+            //Why?
+            internal int copiesInstock = 5;
+            #endregion
         }
         #endregion
 
@@ -16,9 +22,11 @@
         static void Main(string[] args)
         {
             Book book = new Book();
-           // Console.WriteLine(book.password);// compile time error as password is private
-                                             //you can access it only inside the class
-
+            // Console.WriteLine(book.password);// Q1 compile time error as
+                                                // password is private
+                                                //you can access it only inside the class
+            Console.WriteLine(book.copiesInstock);//Q2 it compiles as internal accessable
+                                                  //on the same project(assembly)
         }
     }
 }
