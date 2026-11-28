@@ -1,7 +1,21 @@
-﻿namespace C50_GSatTue_Basics05
+﻿using System.ComponentModel;
+using System.Drawing;
+
+namespace C50_GSatTue_Basics05
 {
     internal class Program
-    {
+    {    
+        #region Question 3
+            //Declare an enum Genre { Fiction, NonFiction, Science }.
+            //Add a Genre property to Book, 
+            //assign it Genre.Science, and print it.
+            public enum Genre
+            {
+                Fiction,
+                NonFiction,
+                Science
+            }
+            #endregion
         #region Question 1
         //Add a private string password = "secret";
         //field to a Book class. Try to print it from Main 
@@ -15,18 +29,24 @@
             //Why?
             internal int copiesInstock = 5;
             #endregion
-        }
+           
+            public Genre Genr { set; get; }
+            }
         #endregion
 
+       
 
-        static void Main(string[] args)
-        {
-            Book book = new Book();
-            // Console.WriteLine(book.password);// Q1 compile time error as
-                                                // password is private
-                                                //you can access it only inside the class
-            Console.WriteLine(book.copiesInstock);//Q2 it compiles as internal accessable
-                                                  //on the same project(assembly)
+
+            static void Main(string[] args)
+            {
+                Book book = new Book();
+                // Console.WriteLine(book.password);// Q1 compile time error as
+                // password is private
+                //you can access it only inside the class
+                Console.WriteLine(book.copiesInstock);//Q2 it compiles as internal accessable
+                                                      //on the same project(assembly)
+                book.Genr = Genre.Science;//Q3
+            }
         }
     }
-}
+
