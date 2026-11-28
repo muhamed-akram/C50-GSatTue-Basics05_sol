@@ -1,5 +1,6 @@
 ﻿using System.ComponentModel;
 using System.Drawing;
+using System.Reflection;
 
 namespace C50_GSatTue_Basics05
 {
@@ -23,6 +24,9 @@ namespace C50_GSatTue_Basics05
         public class Book
         {
             private string password = "secret";
+           //Question 3
+            public string title;
+            public string field;
             #region Question 2
             //Add an internal int copiesInStock = 5;
             //field to Book. Print it from Main. Does it compile? 
@@ -45,15 +49,22 @@ namespace C50_GSatTue_Basics05
                 //you can access it only inside the class
                 Console.WriteLine(book.copiesInstock);//Q2 it compiles as internal accessable
                                                       //on the same project(assembly)
-                book.Genr = Genre.Science;//Q3
-            #region Question 4 
+
+            //Q3
+            book.title = "OS";
+            book.field = "Low code";
+            Console.WriteLine(book.title +"\n" + book.field);
+
+
+                book.Genr = Genre.Science;//Q4
+            #region Question 5 
             //Using the Genre enum above, print the underlying int value of 
             //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
-            Console.WriteLine((int)Genre.Fiction);//Q4
-            Console.WriteLine((int)Genre.NonFiction);//Q4
+            Console.WriteLine((int)Genre.Fiction);//Q5
+            Console.WriteLine((int)Genre.NonFiction);//Q5
             Console.WriteLine((int)Genre.Science);
             #endregion
-            #region Question 5 
+            #region Question 6 
             //Given int genreNumber = 1;
             //cast it into a Genre value and print the result.
             Genre gen;
@@ -61,13 +72,14 @@ namespace C50_GSatTue_Basics05
             gen = (Genre)genreNumber;
             Console.WriteLine(gen);
             #endregion
-            #region Question 6
+            #region Question 7
             //Given Genre genre = Genre.Fiction;,
             //convert it into a string using ToString() and print it.
             Genre genre = Genre.Fiction;
             Console.WriteLine(genre.ToString());//you can save the result in string variable
 
             #endregion
+
         }
     }
     }
