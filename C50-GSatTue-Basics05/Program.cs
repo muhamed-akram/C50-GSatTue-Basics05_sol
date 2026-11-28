@@ -61,6 +61,13 @@ namespace C50_GSatTue_Basics05
             gen = (Genre)genreNumber;
             Console.WriteLine(gen);
             #endregion
+            #region Question 6
+            //Given Genre genre = Genre.Fiction;,
+            //convert it into a string using ToString() and print it.
+            Genre genre = Genre.Fiction;
+            Console.WriteLine(genre.ToString());//you can save the result in string variable
+
+            #endregion
         }
     }
     }
