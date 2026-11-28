@@ -79,6 +79,16 @@ namespace C50_GSatTue_Basics05
             Console.WriteLine(genre.ToString());//you can save the result in string variable
 
             #endregion
+            #region Question 8
+            //Given string genreText = "Science";,
+            //convert it into a Genre value using Enum.Parse() and 
+            //print the result.
+            string genreText = "Science";
+            Genre g1;
+            g1 = (Genre)Enum.Parse(typeof(Genre),genreText);
+            Console.WriteLine(g1);
+            #endregion
+
 
         }
     }
